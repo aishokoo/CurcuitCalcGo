@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Калькулятор струмів КЗ</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="navigations">Калькулятори</h1>
+            <nav class="links">
+                <a href="/">Практична 4</a>
+            </nav>
+        </header>
+
+        <h1 class="title">Розрахунок струму трифазного КЗ, струму однофазного КЗ, та перевірки на термічну та динамічну стійкість.</h1>
+
+        <div class="box">
+            <form action="/calculate" method="POST">
+                <h3>Пункт 1</h3>
+                <div class="input-group">
+                    <label for="ik">Струм КЗ (кА):</label>
+                    <input type="number" name="ik" id="ik" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="tf">Фіктивний час вимикання струму КЗ (с):</label>
+                    <input type="number" name="tf" id="tf" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="tp">Потужність ТП ×10³ (кВ·А):</label>
+                    <input type="number" name="tp" id="tp" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="sm">Розрахункове навантаження Sм (кВ·А):</label>
+                    <input type="number" name="sm" id="sm" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="tm">Tм (год):</label>
+                    <input type="number" name="tm" id="tm" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="unom">Напруга (кВ):</label>
+                    <input type="number" name="unom" id="unom" step="any" value="0" required>
+                </div>
+
+                <h3>Пункт 2</h3>
+                <div class="input-group">
+                    <label for="sk">Потужність КЗ (МВ·А):</label>
+                    <input type="number" name="sk" id="sk" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="ucn">Середня номінальна напруга точки (кВ):</label>
+                    <input type="number" name="ucn" id="ucn" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="uk">Напруга короткого замикання трансформатора (кВ):</label>
+                    <input type="number" name="uk" id="uk" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="snomt">Sном.т (кВ·А):</label>
+                    <input type="number" name="snomt" id="snomt" step="any" value="0" required>
+                </div>
+
+                <h3>Пункт 3</h3>
+                <p class="oporu">Опори на шинах 110 кВ підстанції:</p>
+                <div class="input-group">
+                    <label for="rcn">Нормальний режим Rс.н (Ом):</label>
+                    <input type="number" name="rcn" id="rcn" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="xcn">Нормальний режим Xс.н (Ом):</label>
+                    <input type="number" name="xcn" id="xcn" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="rcmin">Мінімальний режим Rс.min (Ом):</label>
+                    <input type="number" name="rcmin" id="rcmin" step="any" value="0" required>
+                </div>
+                <div class="input-group">
+                    <label for="xcmin">Мінімальний режим Xс.min (Ом):</label>
+                    <input type="number" name="xcmin" id="xcmin" step="any" value="0" required>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn-calculate">Розрахувати</button>
+                    <button type="reset" class="btn-clear">Очистити</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

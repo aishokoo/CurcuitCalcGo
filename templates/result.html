@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Результати розрахунку</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="navigations">Калькулятори</h1>
+            <nav class="links">
+                <a href="/">Практична 4</a>
+            </nav>
+        </header>
+
+        <h1 class="title">Результати розрахунку</h1>
+
+        <div class="box_result">
+            <h3>Пункт 1</h3>
+            <p>Розрахунковий струм для нормального режиму = {{.im}} А</p>
+            <p>Розрахунковий струм для післяаварійного режиму = {{.impa}} А</p>
+            <p>Економічний переріз = {{.sek}} мм²</p>
+            <p>Підходить кабель ААБ 10 3х25</p>
+
+            <h3>Пункт 2</h3>
+            <p>Опір елементів заступної схеми Хс = {{.xc}} Ом</p>
+            <p>Опір елементів заступної схеми Хт = {{.xt}} Ом</p>
+            <p>Сумарний опір для точки К1 = {{.xsum}} Ом</p>
+            <p>Початкове діюче значення струму трифазного КЗ = {{.ip0}} кА</p>
+
+            <h3>Пункт 3</h3>
+            
+            <h4>Опори на шинах 10 кВ, приведені до 110 кВ</h4>
+            <p>Хт = {{.xt2}} Ом</p>
+            <p>Хш = {{.xh}} Ом</p>
+            <p>Zш = {{.zh}} Ом</p>
+            <p>Хш.min = {{.xhmin}} Ом</p>
+            <p>Zш.min = {{.zhmin}} Ом</p>
+
+            <h4>Струми КЗ на шинах 10 кВ (приведені до 110 кВ)</h4>
+            <p>Іш3 = {{.ih3}} А</p>
+            <p>Іш2 = {{.ih2}} А</p>
+            <p>Іш.min3 = {{.ihmin3}} А</p>
+            <p>Іш.min2 = {{.ihmin2}} А</p>
+
+            <h4>Опори на шинах 10 кВ (дійсні)</h4>
+            <p>Rш.н = {{.rhn}} Ом</p>
+            <p>Хш.н = {{.xhn}} Ом</p>
+            <p>Zш.н = {{.zhn}} Ом</p>
+            <p>Rш.н.min = {{.rhnmin}} Ом</p>
+            <p>Хш.н.min = {{.xhnmin}} Ом</p>
+            <p>Zш.н.min = {{.zhnmin}} Ом</p>
+
+            <h4>Дійсні струми КЗ на шинах 10 кВ</h4>
+            <p>Іш.н3 = {{.ihn3}} А</p>
+            <p>Іш.н2 = {{.ihn2}} А</p>
+            <p>Іш.н.min3 = {{.ihnmin3}} А</p>
+            <p>Іш.н.min2 = {{.ihnmin2}} А</p>
+
+            <h4>Опори в точці 10</h4>
+            <p>RΣн = {{.rsumn}} Ом</p>
+            <p>ХΣн = {{.xsumn}} Ом</p>
+            <p>ZΣн = {{.zsumn}} Ом</p>
+            <p>RΣн.min = {{.rsumnmin}} Ом</p>
+            <p>ХΣн.min = {{.xsumnmin}} Ом</p>
+            <p>ZΣн.min = {{.zsumnmin}} Ом</p>
+
+            <h4>Струми КЗ в точці 10</h4>
+            <p>Іл.н3 = {{.iln3}} А</p>
+            <p>Іл.н2 = {{.iln2}} А</p>
+            <p>Іл.н.min3 = {{.ilnmin3}} А</p>
+            <p>Іл.н.min2 = {{.ilnmin2}} А</p>
+
+            <div class="button-group">
+                <a href="/" class="btn-calculate">Новий розрахунок</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
